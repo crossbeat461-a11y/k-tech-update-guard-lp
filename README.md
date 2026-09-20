@@ -1,6 +1,6 @@
 # K-Tech Update Guard — Landing Page
 
-**K-Tech Update Guard**（v1.0.3）の公式ランディングページです。
+**K-Tech Update Guard**（v1.0.4）の公式ランディングページです。
 
 - コミュニティの更新を、自分のタイミングで確認
 - チェックした項目だけインストールする
